@@ -1,14 +1,13 @@
-let objectData: {name: string} = {
-    name: "ayeminn"
-}
+let objectData: { name: string } = {
+  name: "ayeminn",
+};
 
-type A = {name: string};
-
-const b: A = {
-    name
-}
+type A = {
+  name: string;
+  age: number;
+};
 
 // Optional Properties
-const obj: {name: string,age?: number} = {
-    name: "ayeminnkyaw"
-}
+const obj: { name: string; age?: number } = {
+  name: "ayeminnkyaw",
+};
